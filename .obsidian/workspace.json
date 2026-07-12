@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "eec76314ceb5ff2c",
+    "type": "split",
+    "children": [
+      {
+        "id": "c3da4484e7d517fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bef0bb4a38d45eed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-Linux-Introduction-History/01-Introduction.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-Introduction"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b2dc91a8487a3b4e",
+    "type": "split",
+    "children": [
+      {
+        "id": "dce52607f61ae6aa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4df7f73bf8114215",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Trình duyệt tệp"
+            }
+          },
+          {
+            "id": "b3d81f84f2921fee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Tìm kiếm"
+            }
+          },
+          {
+            "id": "3a53ffcf926584fe",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Đánh dấu"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "708337faa6a8c3f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "0fbc13fe189ed762",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d1b8bf657fa2b12b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00-Linux-Introduction-History/01-Introduction.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Liên kết đến của 01-Introduction"
+            }
+          },
+          {
+            "id": "bfaffe0bedf89e76",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00-Linux-Introduction-History/01-Introduction.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liên kết đi ra từ 01-Introduction"
+            }
+          },
+          {
+            "id": "2826e588b9c4896d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Thẻ"
+            }
+          },
+          {
+            "id": "515c3820307ff6a2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tất cả thuộc tính"
+            }
+          },
+          {
+            "id": "b29b552ccbbb0c8a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00-Linux-Introduction-History/01-Introduction.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Đề cương của 01-Introduction"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Mở bộ chuyển đổi nhanh": false,
+      "graph:Mở xem biểu đồ": false,
+      "canvas:Tạo bảng mới": false,
+      "daily-notes:Mở ghi chú hôm nay": false,
+      "templates:Chèn mẫu": false,
+      "command-palette:Mở khay lệnh": false,
+      "bases:Tạo cơ sở mới": false
+    }
+  },
+  "active": "bef0bb4a38d45eed",
+  "lastOpenFiles": [
+    "00-Linux-Introduction-History/scripts/README.md",
+    "00-Linux-Introduction-History/01-Introduction.md",
+    "01-Linux-Architecture/labs/README.md",
+    "07-Text-Processing/01-Introduction.md",
+    "06-Filesystem-Hierarchy/08-Summary.md",
+    "06-Filesystem-Hierarchy/07-Interview.md",
+    "06-Filesystem-Hierarchy/06-Troubleshooting.md",
+    "06-Filesystem-Hierarchy/05-Labs.md",
+    "06-Filesystem-Hierarchy/04-Commands.md",
+    "06-Filesystem-Hierarchy/scripts/README.md",
+    "06-Filesystem-Hierarchy/03-Architecture.md",
+    "18-Firewall/02-Theory.md",
+    "18-Firewall/01-Introduction.md",
+    "01-Linux-Architecture/06-Troubleshooting.md",
+    "01-Linux-Architecture/05-Labs.md",
+    "01-Linux-Architecture/01-Introduction.md",
+    "01-Linux-Architecture/07-Interview.md",
+    "01-Linux-Architecture/08-Summary.md",
+    "01-Linux-Architecture/03-Architecture.md",
+    "01-Linux-Architecture/02-Theory.md"
+  ]
+}
