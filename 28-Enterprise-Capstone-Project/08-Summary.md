@@ -27,4 +27,4 @@ Kiến thức trong giáo trình này là nền tảng vững chắc cho vị tr
 ## Điều hướng
 
 - Quay lại: [[../27-Enterprise-Deployment-Patterns/README|Module 27 — Enterprise Deployment Patterns]]
-- Xem lại toàn bộ giáo trình: [[../00-Master-TOC|Master Table of Contents]]
+- Xem lại toàn bộ giáo trình: [[../README|Master Table of Contents]]

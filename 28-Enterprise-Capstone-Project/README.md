@@ -35,7 +35,7 @@ next: null
 - Tự chẩn đoán và xử lý một sự cố mô phỏng mà không có hướng dẫn từng bước — bài kiểm tra năng lực thực chiến cuối cùng.
 
 > [!note] Self-Review — Kiểm tra độ chính xác (2026-07-12)
-> Module này tổng hợp lại nội dung đã được kiểm chứng qua WebSearch ở từng module riêng lẻ (Module 00-27) — không giới thiệu công nghệ/số liệu mới, chỉ tích hợp. Đã đối chiếu với Master TOC (`00-Master-TOC.md`, dòng 368-377) để đảm bảo đủ các thành phần bắt buộc: quản trị user tập trung, giám sát hiệu năng, log tập trung, chính sách firewall giữa các VM, kịch bản backup/restore có kiểm thử, checklist hardening bảo mật, và bài troubleshooting mô phỏng sự cố thực tế.
+> Module này tổng hợp lại nội dung đã được kiểm chứng qua WebSearch ở từng module riêng lẻ (Module 00-27) — không giới thiệu công nghệ/số liệu mới, chỉ tích hợp. Đã đối chiếu với Master TOC (`README.md`, dòng 368-377) để đảm bảo đủ các thành phần bắt buộc: quản trị user tập trung, giám sát hiệu năng, log tập trung, chính sách firewall giữa các VM, kịch bản backup/restore có kiểm thử, checklist hardening bảo mật, và bài troubleshooting mô phỏng sự cố thực tế.
 
 ## Điều hướng
 
